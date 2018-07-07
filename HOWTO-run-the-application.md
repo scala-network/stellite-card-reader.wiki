@@ -11,4 +11,4 @@ Run the script
 
 Note (7/7/2018) : Currently the main function is just to test communication between reader to card
 
-![screenshot](https://thumb.ibb.co/h7Xh4y/stellite_reader.png)
+![screenshot](https://preview.ibb.co/hs6mWd/stellite_reader.png)
