@@ -1,3 +1,8 @@
+Preconditions
+
+- make sure your smartcard reader is plugged in with driver installed.
+- make sure your javacard applet is installed on card, and the card is inserted on smartcard reader slot
+
 Installing dependencies
 
 - install python2.7x or python3x 
