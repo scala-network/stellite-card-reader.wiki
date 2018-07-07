@@ -1,7 +1,9 @@
 Installing dependencies
 
 - install python2.7x or python3x 
-- install pyscard. Can be installed using pip command --> pip install pyscard
+- install pyscard. Can be installed using pip command
+
+> pip install pyscard
 
 Run the script
 
